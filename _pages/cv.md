@@ -112,7 +112,7 @@ redirect_from:
   <div class="cv-entry">
     <div class="cv-entry__year">Oct–Nov 2026</div>
     <div class="cv-entry__body">
-      <div class="cv-entry__title">Visiting Student Researcher <span style="font-size:0.7em;color:seagreen;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;">upcoming</span></div>
+      <div class="cv-entry__title">Visiting Student Researcher</div>
       <div class="cv-entry__institution">Stanford University 🇺🇸</div>
       <div class="cv-entry__detail">Host: Beverley J. McKeon · Applying SHAP methods to quantify coherent-structure contributions in unsteady turbulent boundary layers · Supported by the France–Stanford Center Visiting Student Researcher Fellowship</div>
     </div>
